@@ -14,3 +14,11 @@ document.writeln("<h1 class= 'text-blue'>Hola mundo </h1>");
 
 //ventanas emergentes
 /*alert('practica alert') */ /*este hace q aparezca una ventanada emergente en la pagina*/ 
+
+//variables var-let-const
+//const deja el dato fijo
+const taiga = 'https://tree.taiga.io/project/earias08-comision-web16/timeline'
+console.log(taiga) //mostramos en consola
+document.writeln( '<p>'+taiga+'</p>' ) //ponemos el texto con un parrafo esto se llama concatenar 
+document.writeln(taiga) // forma normal de mostrar en documento en la hoja
+document.writeln('nuevo texto')
